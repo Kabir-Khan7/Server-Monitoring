@@ -1,0 +1,4 @@
+minute_ts,server_id,check_type,count,up,down,p50_ms,p90_ms,mean_ms,stddev_ms
+20251119T2251,Google-Homepage,domain,14,14,0,1081.69,1138.27,1090.25,60.67
+20251119T2251,Python-Foundation,domain,14,14,0,755.71,774.23,751.73,20.89
+20251119T2251,Failing-Domain-Test,domain,14,0,14,,,,

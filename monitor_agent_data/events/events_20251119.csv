@@ -1,0 +1,67 @@
+ts,server_id,check_type,target,status,rtt_ms,error
+2025-11-19T17:51:34.404058+00:00,Google-Homepage,domain,https://www.google.com,UP,969.63,
+2025-11-19T17:51:35.143261+00:00,Python-Foundation,domain,https://www.python.org,UP,739.2,
+2025-11-19T17:51:35.268252+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4F68ABA0>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:36.330559+00:00,Google-Homepage,domain,https://www.google.com,UP,1062.31,
+2025-11-19T17:51:37.096761+00:00,Python-Foundation,domain,https://www.python.org,UP,766.2,
+2025-11-19T17:51:37.096761+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4F8BFEC0>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:38.347202+00:00,Google-Homepage,domain,https://www.google.com,UP,1250.44,
+2025-11-19T17:51:39.113379+00:00,Python-Foundation,domain,https://www.python.org,UP,766.18,
+2025-11-19T17:51:39.113379+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA93920>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:40.143617+00:00,Google-Homepage,domain,https://www.google.com,UP,1030.24,
+2025-11-19T17:51:40.938402+00:00,Python-Foundation,domain,https://www.python.org,UP,779.19,
+2025-11-19T17:51:40.938402+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA92F90>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:42.041971+00:00,Google-Homepage,domain,https://www.google.com,UP,1103.57,
+2025-11-19T17:51:42.752930+00:00,Python-Foundation,domain,https://www.python.org,UP,710.96,
+2025-11-19T17:51:42.768555+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FABCF80>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:43.831273+00:00,Google-Homepage,domain,https://www.google.com,UP,1061.71,
+2025-11-19T17:51:44.607566+00:00,Python-Foundation,domain,https://www.python.org,UP,774.29,
+2025-11-19T17:51:44.608566+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FABD580>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:45.754680+00:00,Google-Homepage,domain,https://www.google.com,UP,1146.11,
+2025-11-19T17:51:46.503395+00:00,Python-Foundation,domain,https://www.python.org,UP,748.71,
+2025-11-19T17:51:46.503395+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA93AA0>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:47.565331+00:00,Google-Homepage,domain,https://www.google.com,UP,1061.94,
+2025-11-19T17:51:48.339435+00:00,Python-Foundation,domain,https://www.python.org,UP,774.1,
+2025-11-19T17:51:48.354326+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA92510>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:49.474662+00:00,Google-Homepage,domain,https://www.google.com,UP,1119.98,
+2025-11-19T17:51:50.213119+00:00,Python-Foundation,domain,https://www.python.org,UP,738.46,
+2025-11-19T17:51:50.213119+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA93B90>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:51.322707+00:00,Google-Homepage,domain,https://www.google.com,UP,1107.58,
+2025-11-19T17:51:52.066102+00:00,Python-Foundation,domain,https://www.python.org,UP,741.39,
+2025-11-19T17:51:52.070100+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FABC170>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:53.181686+00:00,Google-Homepage,domain,https://www.google.com,UP,1111.59,
+2025-11-19T17:51:53.944378+00:00,Python-Foundation,domain,https://www.python.org,UP,762.69,
+2025-11-19T17:51:53.944378+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FABDBE0>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:55.019416+00:00,Google-Homepage,domain,https://www.google.com,UP,1075.04,
+2025-11-19T17:51:55.770355+00:00,Python-Foundation,domain,https://www.python.org,UP,750.94,
+2025-11-19T17:51:55.770355+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FABDB50>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:56.856814+00:00,Google-Homepage,domain,https://www.google.com,UP,1084.29,
+2025-11-19T17:51:57.568277+00:00,Python-Foundation,domain,https://www.python.org,UP,711.46,
+2025-11-19T17:51:57.583844+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA93350>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:51:58.662929+00:00,Google-Homepage,domain,https://www.google.com,UP,1079.09,
+2025-11-19T17:51:59.425412+00:00,Python-Foundation,domain,https://www.python.org,UP,760.48,
+2025-11-19T17:51:59.427412+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA933B0>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:52:01.603109+00:00,Google-Homepage,domain,https://www.google.com,UP,2175.7,
+2025-11-19T17:52:02.389837+00:00,Python-Foundation,domain,https://www.python.org,UP,786.73,
+2025-11-19T17:52:02.405407+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA93110>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:52:03.474991+00:00,Google-Homepage,domain,https://www.google.com,UP,1069.58,
+2025-11-19T17:52:04.232974+00:00,Python-Foundation,domain,https://www.python.org,UP,742.41,
+2025-11-19T17:52:04.232974+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FABCB00>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:52:05.317618+00:00,Google-Homepage,domain,https://www.google.com,UP,1084.64,
+2025-11-19T17:52:06.108189+00:00,Python-Foundation,domain,https://www.python.org,UP,775.0,
+2025-11-19T17:52:06.108189+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FABC9E0>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:52:07.216287+00:00,Google-Homepage,domain,https://www.google.com,UP,1092.53,
+2025-11-19T17:52:08.029379+00:00,Python-Foundation,domain,https://www.python.org,UP,813.09,
+2025-11-19T17:52:08.029379+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FABC3B0>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:52:09.132723+00:00,Google-Homepage,domain,https://www.google.com,UP,1103.34,
+2025-11-19T17:52:09.911431+00:00,Python-Foundation,domain,https://www.python.org,UP,773.86,
+2025-11-19T17:52:09.915400+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4F68ABA0>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:52:11.092179+00:00,Google-Homepage,domain,https://www.google.com,UP,1172.75,
+2025-11-19T17:52:11.669032+00:00,Python-Foundation,domain,https://www.python.org,UP,575.85,
+2025-11-19T17:52:11.669032+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA93A70>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:52:12.719817+00:00,Google-Homepage,domain,https://www.google.com,UP,1049.79,
+2025-11-19T17:52:13.235874+00:00,Python-Foundation,domain,https://www.python.org,UP,515.06,
+2025-11-19T17:52:13.235874+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FA93EF0>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2025-11-19T17:52:14.326154+00:00,Google-Homepage,domain,https://www.google.com,UP,1090.28,
+2025-11-19T17:52:14.837637+00:00,Python-Foundation,domain,https://www.python.org,UP,511.48,
+2025-11-19T17:52:14.853235+00:00,Failing-Domain-Test,domain,https://nonexistent-server-test-12345.com,DOWN (Exception),,"HTTPSConnectionPool(host='nonexistent-server-test-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001EA4FABDA90>: Failed to resolve 'nonexistent-server-test-12345.com' ([Errno 11001] getaddrinfo failed)""))"
